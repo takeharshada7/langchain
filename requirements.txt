@@ -1,0 +1,7 @@
+langchain>=1.0.0
+langchain-google-genai>=1.0.10
+langchain-core>=0.0.202
+langchain-mcp-adapters==0.1.13
+fastmcp>=2.2.6
+httpx>=0.24.0
+python-dotenv>=1.0.0
